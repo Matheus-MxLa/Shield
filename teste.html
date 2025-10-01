@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ativbidade Mobilia</title>
+</head>
+<body>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">1 Teste</a>
+                </li>
+                <li>
+                    <a href="#">2 Teste</a>
+                    <ul>
+                        <li>
+                            <a href="#">1 Lista</a>
+                        </li>
+                        <li>
+                            <a href="#">1 Lista</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">3 Teste</a>
+                </li>
+                <li>
+                    <a href="#">4 Teste</a>
+                </li>
+                <li>
+                    <a href="#">5 Teste</a>
+                </li>
+            </ul>
+        </nav>
+        <h1>SEI LA</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam nesciunt odit nihil itaque incidunt officia distinctio perferendis enim, similique fugiat quod iste doloribus quibusdam nobis dolores animi excepturi ad ducimus.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sint saepe, inventore maiores repudiandae architecto at. Aspernatur quam natus ex amet tenetur vel, eum cum tempora, corrupti quo corporis voluptate saepe.</p>
+                <p id="btn-modal">Abrir Modal</p>
+                <div id="modal">
+                    <div>
+                        <h2>Janela modal</h2>
+                        <p>Conteudo Modal</p>
+                    </div>
+                </div>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                text-decoration: none;
+            }
+            nav > ul li {
+                text-align: center;
+                padding: 1vw 4vw 1vw 1vw;
+            }
+            nav ul {
+                display: flex;
+            }
+            nav ul li a {
+                text-decoration: none;
+                color: #000000;
+                font-weight: bold;
+            }
+            nav ul li ul {
+                display: none;
+            }
+            nav ul li:hover ul{
+                display: block;
+                position: absolute;
+            }
+            nav ul li a:hover {
+                background-color: aqua;
+                border-radius: 5px;
+                border: 1px solid #000000;
+                border-color: black;
+            }
+            div#modal{
+                position: absolute;
+                top: 0;
+                width: 100vw;
+                height: 100vh;
+                background-color: #00000048;
+                display: none;
+            }
+            div#modal div{
+                background: white;
+                margin: 25vh 25vw;
+            }
+        </style>
+        <script>
+            let btnModal = document.getElementById("btn-modal");
+            let Modal =  document.getElementById("modal");
+            btnModal.addEventListener("click",function(){
+                console.log("Foi");
+                modal.style.display="block";
+            })
+            modal.addEventListener("click",function() {
+                modal.style.display="none"
+            })
+
+
+        </script>
+</body>
+</html>
